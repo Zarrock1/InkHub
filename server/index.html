@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InkHub</title>
+<h1>InkHub</h1>
+<label>Токен устройства <input type="password" id="token" autocomplete="off"></label>
+<button id="refresh">Открыть библиотеку</button>
+<form id="send">
+<p><input id="url" type="url" placeholder="https://…"><input id="title" placeholder="Заголовок"></p>
+<textarea id="text" rows="6" placeholder="Текст статьи"></textarea>
+<button>Отправить</button>
+</form>
+<input id="search" type="search" placeholder="Поиск по тексту">
+<output id="result"></output>
+<ul id="library"></ul>
+<pre id="body"></pre>
+<script src="/ui.js"></script>
+</html>

@@ -1,0 +1,7 @@
+**
+!server/
+!server/*.py
+!server/*.html
+!server/*.js
+!server/requirements.txt
+!deploy/Dockerfile
