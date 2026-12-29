@@ -1,4 +1,4 @@
-# InkHub 0.2.0
+# InkHub 0.2.1
 
 Экспериментальная читалка статей для PocketBook. Нативный клиент на C
 использует InkView и libcurl. Python-сервер хранит общую библиотеку в SQLite.
@@ -32,7 +32,7 @@ docker compose -f deploy/compose.yaml exec inkhub rm /tmp/ИМЯ.key
 
 ## PocketBook
 
-1. Скопируйте InkHub.app в applications в корне внутренней памяти по USB.
+1. Распакуйте InkHub-PocketBook.zip и скопируйте InkHub.app в applications в корне внутренней памяти по USB.
 2. Создайте рядом с applications папку InkHub. В ней создайте текстовый файл
    config без расширения, UTF-8 без BOM. Первая строка содержит адрес сервера
    вида https://ink.example.org без завершающего слеша. Вторая содержит только

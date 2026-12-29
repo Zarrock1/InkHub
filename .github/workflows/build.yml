@@ -42,7 +42,8 @@ jobs:
         with:
           name: InkHub-arm
       - run: zip -r extension.zip extension
-      - run: sha256sum InkHub.app extension.zip > SHA256SUMS
-      - run: gh release create "$GITHUB_REF_NAME" InkHub.app extension.zip SHA256SUMS --generate-notes --prerelease
+      - run: zip InkHub-PocketBook.zip InkHub.app
+      - run: sha256sum InkHub-PocketBook.zip extension.zip > SHA256SUMS.txt
+      - run: gh release create "$GITHUB_REF_NAME" InkHub-PocketBook.zip extension.zip SHA256SUMS.txt --generate-notes --prerelease
         env:
           GH_TOKEN: ${{ github.token }}

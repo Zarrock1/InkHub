@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "InkHub",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "permissions": ["activeTab", "scripting", "storage", "contextMenus"],
   "optional_host_permissions": ["https://*/*"],
   "action": {"default_title": "Отправить в InkHub"},
